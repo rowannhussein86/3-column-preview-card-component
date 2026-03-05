@@ -1,0 +1,75 @@
+.main {
+    margin : 20px 20px ;
+    display : flex ; 
+    flex-direction: column;
+    border-radius: 50%;
+}
+.prod1 , .prod2 , .prod3 {
+    padding: 40px 40px ;
+}
+.prod1{
+    background-color: hsl(31, 77%, 52%);
+}
+.prod2{
+    background-color: hsl(184, 100%, 22%);
+}
+.prod3{
+    background-color: hsl(179, 100%, 13%);
+}
+.pic{
+    width : 65px ; 
+    height : 40px ; 
+}
+.pic1{
+    background-image: url(images/icon-sedans.svg);
+}
+.pic2 {
+    background-image : url(images/icon-suvs.svg);
+}
+.pic3 {
+    background-image: url(images/icon-luxury.svg);
+}
+h1 {
+    color : white ; 
+    text-transform: uppercase;
+    font-family: 'Big Shoulders';
+}
+.des {
+    color :  hsla(0, 0%, 100%, 0.75) ;
+    line-height: 1.4;
+}
+.btn {
+    background-color: white;
+    width : 9a0px ;
+    margin-top : 20px ; 
+    border : 0 ; 
+    padding : 15px 25px ;
+    border-radius: 40px ;
+    font-family: 'Lexend Deca';
+    display : flex ; 
+    justify-content: center;
+}
+.btn1 {
+    color : hsl(31, 77%, 52%);
+}
+.btn2 {
+    color : hsl(184, 100%, 22%);
+}
+.btn3 {
+    color : hsl(179, 100%, 13%);
+}
+
+@media (min-width : 1440px){
+    body {
+        margin : 100px 300px ;
+    }
+    .main {
+        margin : 30px 100px ;
+        display : flex ; 
+        flex-direction: row;
+        height: 450px;
+    }
+    .des {
+        margin : 30px 30px 50px 0 ;
+    }
+}
